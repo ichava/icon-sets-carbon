@@ -1,9 +1,10 @@
 # ichava/icon-sets-carbon
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-carbon)](https://packagist.org/packages/ichava/icon-sets-carbon)
 [![Tests](https://github.com/ichava/icon-sets-carbon/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-carbon/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-carbon/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-carbon/actions/workflows/code-quality.yml)
 [![License MIT and Apache-2.0](https://img.shields.io/badge/license-MIT%20code%20%7C%20Apache--2.0%20icons-blue.svg)](ATTRIBUTION.md)
+
+No registry badge: `ichava/icon-sets-carbon` is not on Packagist, and installs come from the GitHub tags.
 
 The licence badge names both licences: the package code is MIT and the icons are Apache-2.0 (see [License](#license)).
 

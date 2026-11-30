@@ -4,6 +4,10 @@ All notable changes to `ichava/icon-sets-carbon` follow [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Changed
+
+- The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-carbon`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
+
 ## [0.1.0] - 2026-11-13
 
 First release of `ichava/icon-sets-carbon` (pack plan rank, owner decision of 2026-11-04 to ship every planned pack in v0.1.0).
